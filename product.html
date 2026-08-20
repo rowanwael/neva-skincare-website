@@ -4,32 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Product</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <header>
-        <img src="assets/logo.png" class="logo" alt="Néva">
-        <nav>
-            <ul>
-                <li class="shop-dropdown">
-                    <a href="shop.html">Shop</a>
-        
-                    <ul class="dropdown">
-                        <li><a href="shop.html?category=cleansers">Cleansers</a></li>
-                        <li><a href="shop.html?category=body-care">Body Care</a></li>
-                        <li><a href="shop.html?category=moisturisers">Moisturisers</a></li>
-                        <li><a href="shop.html?category=sun-care">Sun Care</a></li>
-                        <li><a href="shop.html?category=serums">Serums</a></li>
-                        <li><a href="shop.html?category=extras">Extras</a></li>
-                    </ul>
-                </li>
-                <li><a href="about.html">About</a></li>
-                <li>
-                    <button type="button" id="cart-button">
-                        Cart <span id="cart-count">0</span>
-                    </button>
-                </li>
-            </ul>
-        </nav>
+        <div class="navbar">
+            <img src="assets/logo-h.png" class="logo" alt="Néva">
+            <nav>
+                <ul>
+                    <li class="shop-dropdown">
+                        <a href="shop.html">Shop <span class="arrow">⌄</span></a>
+            
+                        <ul class="dropdown">
+                            <li><a href="shop.html?category=cleansers">Cleansers</a></li>
+                            <li><a href="shop.html?category=body-care">Body Care</a></li>
+                            <li><a href="shop.html?category=moisturisers">Moisturisers</a></li>
+                            <li><a href="shop.html?category=sun-care">Sun Care</a></li>
+                            <li><a href="shop.html?category=serums">Serums</a></li>
+                            <li><a href="shop.html?category=extras">Extras</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li>
+                        <button type="button" id="cart-button">
+                            Cart <span id="cart-count">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
         <span id="announcement">SUMMER SALE IS ON</span>
     </header>
 
@@ -50,13 +53,13 @@
                 <span id="cart-total">EGP 0</span>
             </p>
     
-            <button type="button" id="checkout-button">
+            <button type="button" id="checkout-button" class="primary-button">
                 Checkout
             </button>
         </div>
     
     </aside>
-    
+
     <main>
         <section class="product">
             <img id="product-image" src="" alt="">
@@ -64,7 +67,7 @@
                 <h1 id="product-name"></h1>
                 <p id="product-description"></p>
                 <p id="product-price"></p>
-                <button type="button">Add to Cart</button>
+                <button type="button" class="primary-button">Add to Cart</button>
             </div>
             <div class="product-details">
                 <h2>How to use</h2>
@@ -89,7 +92,7 @@
                 <p>Based on 24 reviews</p>
             </div>
         
-            <button type="button" id="review-button">
+            <button type="button" id="review-button" class="secondary-button">
                 Write a Review
             </button>
         
@@ -130,7 +133,7 @@
                 <label for="review-text">Your Review</label>
                 <textarea id="review-text" name="review" required></textarea>
         
-                <button type="submit">Submit Review</button>
+                <button type="submit" class="seondary-button">Submit Review</button>
         
             </form>
         

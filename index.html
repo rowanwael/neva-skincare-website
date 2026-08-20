@@ -4,32 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Néva</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <header>
-        <img src="assets/logo.png" class="logo" alt="Néva">
-        <nav>
-            <ul>
-                <li class="shop-dropdown">
-                    <a href="shop.html">Shop</a>
-        
-                    <ul class="dropdown">
-                        <li><a href="shop.html?category=cleansers">Cleansers</a></li>
-                        <li><a href="shop.html?category=body-care">Body Care</a></li>
-                        <li><a href="shop.html?category=moisturisers">Moisturisers</a></li>
-                        <li><a href="shop.html?category=sun-care">Sun Care</a></li>
-                        <li><a href="shop.html?category=serums">Serums</a></li>
-                        <li><a href="shop.html?category=extras">Extras</a></li>
-                    </ul>
-                </li>
-                <li><a href="about.html">About</a></li>
-                <li>
-                    <button type="button" id="cart-button">
-                        Cart <span id="cart-count">0</span>
-                    </button>
-                </li>
-            </ul>
-        </nav>
+        <div class="navbar">
+            <img src="assets/logo-h.png" class="logo" alt="Néva">
+            <nav>
+                <ul>
+                    <li class="shop-dropdown">
+                        <a href="shop.html">Shop <span class="arrow">⌄</span></a>
+            
+                        <ul class="dropdown">
+                            <li><a href="shop.html?category=cleansers">Cleansers</a></li>
+                            <li><a href="shop.html?category=body-care">Body Care</a></li>
+                            <li><a href="shop.html?category=moisturisers">Moisturisers</a></li>
+                            <li><a href="shop.html?category=sun-care">Sun Care</a></li>
+                            <li><a href="shop.html?category=serums">Serums</a></li>
+                            <li><a href="shop.html?category=extras">Extras</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li>
+                        <button type="button" id="cart-button">
+                            Cart <span id="cart-count">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
         <span id="announcement">SUMMER SALE IS ON</span>
     </header>
     
@@ -50,18 +53,18 @@
                 <span id="cart-total">EGP 0</span>
             </p>
     
-            <button type="button" id="checkout-button">
+            <button type="button" id="checkout-button" class="primary-button">
                 Checkout
             </button>
         </div>
     
     </aside>
-    
+
     <section class="hero">
         <div class="hero-content">
             <h1>Skincare for everyday</h1>
             <p>Thoughtfully made essentials for everyday care.</p>
-            <a href="shop.html" class="hero-button">Shop Now</a>
+            <a href="shop.html" class="primary-button">Shop Now</a>
         </div>
     </section>
     
@@ -71,7 +74,7 @@
             We believe skincare should be simple, effective, and made for
             everyday routines.
         </p>
-        <a href="about.html" class="about-button">Learn More</a>
+        <a href="about.html" class="secondary-button">Learn More</a>
     </section>
 
     <section class="best-sellers">
@@ -86,7 +89,7 @@
                 </a>
                 <p>A refreshing gel cleanser designed for combination and oily skin.</p>
                 <p>EGP 420</p>
-                <button type="button">Add to Cart</button>
+                <button type="button" class="primary-button">Add to Cart</button>
             </article>
     
             <article class="product-card">
@@ -96,7 +99,7 @@
                 </a>
                 <p>A nourishing body lotion that leaves skin feeling soft and smooth.</p>
                 <p>EGP 390</p>
-                <button type="button">Add to Cart</button>
+                <button type="button" class="primary-button">Add to Cart</button>
             </article>
     
             <article class="product-card">
@@ -106,7 +109,7 @@
                 </a>
                 <p>A lightweight serum designed to support a more even-looking complexion.</p>
                 <p>EGP 560</p>
-                <button type="button">Add to Cart</button>
+                <button type="button" class="primary-button">Add to Cart</button>
             </article>
     
             <article class="product-card">
@@ -116,7 +119,7 @@
                 </a>
                 <p>Lightweight daily sun protection with a comfortable finish.</p>
                 <p>EGP 590</p>
-                <button type="button">Add to Cart</button>
+                <button type="button" class="primary-button">Add to Cart</button>
             </article>
     
         </div>
@@ -172,7 +175,7 @@
     
             <div class="routine-offer">
                 <p>Complete routine: <s>EGP 1,460</s> <strong>EGP 1,200</strong></p>
-                <button type="button">Add Routine to Cart</button>
+                <button type="button" class="primary-button">Add Routine to Cart</button>
             </div>
     
         </div>
@@ -216,7 +219,7 @@
     
         </div>
     
-        <a href="shop.html" class="shop-all">Shop All</a>
+        <a href="shop.html" class="secondary-button">Shop All</a>
     </section>
 
     <footer>

@@ -1,0 +1,183 @@
+@font-face {
+    font-family: "The Seasons";
+    src: url("../assets/fonts/Fontspring-DEMO-theseasons-reg.otf") format("opentype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "The Seasons";
+    src: url("../assets/fonts/Fontspring-DEMO-theseasons-bd.otf") format("opentype");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/Inter_24pt-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/Inter_24pt-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/Inter_24pt-SemiBold.ttf") format("truetype");
+    font-weight: 700;
+}
+
+:root {
+    --soft-mist: #F1F5F2; /*main background*/
+    --pale-eualypyus: #D6E3DC; /*secondary background*/
+    --deep-forest: #315248; /*primary accent*/
+    --soft-lilac: #C9C5D8; /*secondary accent*/
+    --fresh-lime: #DCEB9B; /*highlight*/
+    --deep--charcoal: #202725; /*text*/
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: var(--deep--charcoal);
+    background-color: var(--soft-mist);
+    line-height: 1.5;
+}
+
+h1, h2, h3 {
+    font-family: "The Seasons", serif;
+    color: var(--deep--charcoal);
+}
+
+.primary-button {
+    background-color: var(--deep-forest);
+    color: var(--soft-mist);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-family: "Inter";
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-button:hover {
+    transform: scale(1.03);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.secondary-button {
+    background-color: transparent;
+    color: var(--deep-forest);
+    border: 2px solid var(--deep-forest);
+    border-radius: 6px;
+    padding: 12px 24px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.secondary-button:hover {
+    background-color: var(--fresh-lime);
+    color: var(--deep-forest);
+}
+
+section {
+    padding: 80px 5%;
+}
+
+h1 {
+    font-size: 56px;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+}
+
+header {
+    background-color: var(--soft-mist);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+nav ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    align-items: stretch;
+}
+
+nav li a, nav li button{
+    text-decoration: none;
+    color: var(--deep-forest);
+    background: none;
+    border: none;
+    font: inherit;
+    display: block;
+    padding: 25px 20px;
+    font-weight: bold;
+}
+
+nav li a:hover,  nav li button:hover{
+    background-color: var(--pale-eualypyus);
+}
+
+header .logo {
+    width: 120px;
+}
+
+#announcement {
+    display: block;
+    background-color: var(--soft-lilac);
+    color: var(--soft-mist);
+    text-align: center;
+    padding: 3px 10px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+}
+
+.dropdown {
+    display: none;
+    position: absolute; /*Don't take up normal space in the navbar. I want to position you myself*/
+    top: 100%; /*Put the top of the dropdown 100% of the parent's height down*/
+    left: 0;
+    background-color: var(--soft-mist);
+    list-style: none;
+}
+
+.shop-dropdown:hover .dropdown {
+    display: block;
+}
+
+.shop-dropdown {
+    position: relative; /*use shop as your reference point*/
+}

@@ -4,27 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <header>
-        <img src="assets/logo.png" class="logo" alt="Néva">
-        <nav>
-            <ul>
-                <li class="shop-dropdown">
-                    <a href="shop.html">Shop</a>
-        
-                    <ul class="dropdown">
-                        <li><a href="shop.html?category=cleansers">Cleansers</a></li>
-                        <li><a href="shop.html?category=body-care">Body Care</a></li>
-                        <li><a href="shop.html?category=moisturisers">Moisturisers</a></li>
-                        <li><a href="shop.html?category=sun-care">Sun Care</a></li>
-                        <li><a href="shop.html?category=serums">Serums</a></li>
-                        <li><a href="shop.html?category=extras">Extras</a></li>
-                    </ul>
-                </li>
-                <li><a href="cart.html">Cart</a></li>
-            </ul>
-        </nav>
+        <div class="navbar">
+            <img src="assets/logo-h.png" class="logo" alt="Néva">
+            <nav>
+                <ul>
+                    <li class="shop-dropdown">
+                        <a href="shop.html">Shop <span class="arrow">⌄</span></a>
+            
+                        <ul class="dropdown">
+                            <li><a href="shop.html?category=cleansers">Cleansers</a></li>
+                            <li><a href="shop.html?category=body-care">Body Care</a></li>
+                            <li><a href="shop.html?category=moisturisers">Moisturisers</a></li>
+                            <li><a href="shop.html?category=sun-care">Sun Care</a></li>
+                            <li><a href="shop.html?category=serums">Serums</a></li>
+                            <li><a href="shop.html?category=extras">Extras</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
         <span id="announcement">SUMMER SALE IS ON</span>
     </header>
 
@@ -45,7 +47,7 @@
                 <span id="cart-total">EGP 0</span>
             </p>
     
-            <button type="button" id="checkout-button">
+            <button type="button" id="checkout-button" class="primary-button">
                 Checkout
             </button>
         </div>
@@ -65,10 +67,10 @@
                 
                 Simple care. Thoughtfully made.
             </p>
-            <a href="shop.html" class="shop-all">Explore Shop</a>
+            <a href="shop.html" class="primary-button">Explore Shop</a>
         </div>
     </main>
-    
+
     <footer>
         <img src=assets/logo.png class="logo" alt="Néva">
         <ul>
