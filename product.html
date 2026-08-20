@@ -28,6 +28,103 @@
         </nav>
         <span id="announcement">SUMMER SALE IS ON</span>
     </header>
+
+    <main>
+        <section class="product">
+            <img id="product-image" src="" alt="">
+            <div class="product-content">
+                <h1 id="product-name"></h1>
+                <p id="product-description"></p>
+                <p id="product-price"></p>
+                <button type="button">Add to Cart</button>
+            </div>
+            <div class="product-details">
+                <h2>How to use</h2>
+                <p id="how-to-use"></p>
+                <h2>Ingredients</h2>
+                <p id="ingredients"></p>
+            </div>
+        </section>
+
+        <section class="related-products">
+            <h2>You May Also Like</h2>
+            <div class="product-grid product-grid--scroll" id="related-products"></div>
+        </section>
+
+        <section class="reviews">
+
+            <h2>Customer Reviews</h2>
+        
+            <div class="review-summary">
+                <strong>4.8 out of 5</strong>
+                <span>★★★★★</span>
+                <p>Based on 24 reviews</p>
+            </div>
+        
+            <button type="button" id="review-button">
+                Write a Review
+            </button>
+        
+            <form class="review-form" id="review-form">
+        
+                <label for="review-name">Name</label>
+                <input type="text" id="review-name" name="name" required>
+        
+                <fieldset>
+                    <legend>Your Rating</legend>
+        
+                    <label>
+                        <input type="radio" name="rating" value="5">
+                        ★★★★★
+                    </label>
+        
+                    <label>
+                        <input type="radio" name="rating" value="4">
+                        ★★★★☆
+                    </label>
+        
+                    <label>
+                        <input type="radio" name="rating" value="3">
+                        ★★★☆☆
+                    </label>
+        
+                    <label>
+                        <input type="radio" name="rating" value="2">
+                        ★★☆☆☆
+                    </label>
+        
+                    <label>
+                        <input type="radio" name="rating" value="1">
+                        ★☆☆☆☆
+                    </label>
+                </fieldset>
+        
+                <label for="review-text">Your Review</label>
+                <textarea id="review-text" name="review" required></textarea>
+        
+                <button type="submit">Submit Review</button>
+        
+            </form>
+        
+            <div class="review-list">
+        
+                <article class="review">
+                    <h3>★★★★★</h3>
+                    <p>My skin feels so much cleaner without feeling dry.</p>
+                    <p>— Sarah</p>
+                </article>
+        
+                <article class="review">
+                    <h3>★★★★☆</h3>
+                    <p>Really gentle and works well in my morning routine.</p>
+                    <p>— Maya</p>
+                </article>
+        
+            </div>
+        
+        </section>
+    </main>
+
     <footer>
         <img src=assets/logo.png class="logo" alt="Néva">
         <ul>
