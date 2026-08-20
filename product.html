@@ -23,12 +23,40 @@
                     </ul>
                 </li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="cart.html">Cart</a></li>
+                <li>
+                    <button type="button" id="cart-button">
+                        Cart <span id="cart-count">0</span>
+                    </button>
+                </li>
             </ul>
         </nav>
         <span id="announcement">SUMMER SALE IS ON</span>
     </header>
 
+    <aside class="cart-sidebar" id="cart-sidebar">
+
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button type="button" id="close-cart">×</button>
+        </div>
+    
+        <div id="cart-items">
+            <!-- JavaScript adds cart items here -->
+        </div>
+    
+        <div class="cart-summary">
+            <p>
+                Subtotal:
+                <span id="cart-total">EGP 0</span>
+            </p>
+    
+            <button type="button" id="checkout-button">
+                Checkout
+            </button>
+        </div>
+    
+    </aside>
+    
     <main>
         <section class="product">
             <img id="product-image" src="" alt="">

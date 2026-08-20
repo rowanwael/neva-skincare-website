@@ -27,6 +27,31 @@
         </nav>
         <span id="announcement">SUMMER SALE IS ON</span>
     </header>
+
+    <aside class="cart-sidebar" id="cart-sidebar">
+
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button type="button" id="close-cart">×</button>
+        </div>
+    
+        <div id="cart-items">
+            <!-- JavaScript adds cart items here -->
+        </div>
+    
+        <div class="cart-summary">
+            <p>
+                Subtotal:
+                <span id="cart-total">EGP 0</span>
+            </p>
+    
+            <button type="button" id="checkout-button">
+                Checkout
+            </button>
+        </div>
+    
+    </aside>
+
     <main>
         <img src="assets/About.jpg" alt="Arm in trees">
         <div class="about-content">
@@ -40,8 +65,10 @@
                 
                 Simple care. Thoughtfully made.
             </p>
+            <a href="shop.html" class="shop-all">Explore Shop</a>
         </div>
     </main>
+    
     <footer>
         <img src=assets/logo.png class="logo" alt="Néva">
         <ul>
