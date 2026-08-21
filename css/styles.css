@@ -128,14 +128,14 @@ header {
     padding: 0 5%;
 }
 
-nav ul {
+.navbar nav > ul {
     display: flex;
     gap: 10px;
     list-style: none;
     align-items: stretch;
 }
 
-nav li a, nav li button{
+.navbar nav li a, .navbar nav li button{
     text-decoration: none;
     color: var(--deep-forest);
     background: none;
@@ -146,12 +146,16 @@ nav li a, nav li button{
     font-weight: bold;
 }
 
-nav li a:hover,  nav li button:hover{
+.navbar nav li a:hover,nav li button:hover{
     background-color: var(--pale-eualypyus);
 }
 
+.navbar nav .dropdown li a {
+    padding: 10px 15px;
+}
+
 header .logo {
-    width: 120px;
+    width: 140px;
 }
 
 #announcement {
@@ -180,4 +184,45 @@ header .logo {
 
 .shop-dropdown {
     position: relative; /*use shop as your reference point*/
+}
+
+footer {
+    display: flex;
+    background-color: var(--soft-lilac);
+    align-items: stretch;
+    padding: 60px 5%;
+}
+
+.footer-logo .logo {
+    width: 180px;
+    filter: drop-shadow(1px 0px 0px #ffffff)   
+          drop-shadow(-1px 0px 0px #ffffff)  
+          drop-shadow(0px 1px 0px #ffffff)   
+          drop-shadow(0px -1px 0px #ffffff);
+}
+
+.footer-divider {
+    width: 1px;
+    background-color: var(--soft-mist);
+    margin: 0 60px;
+}
+
+.footer-nav ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    list-style: none;
+    gap: 12px;
+}
+
+.footer-nav a {
+    color: var(--soft-mist);
+    text-decoration: none;
+}
+
+.hero {
+    background-image: url(../assets/Hero5.jpg);
+    min-height: 600px;
+    background-size: cover;
+    background-position: center;
 }
