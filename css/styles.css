@@ -432,3 +432,47 @@ footer {
     text-decoration: none;
     margin-top: 25px;
 }
+
+.filter {
+    position: relative;
+}
+
+.filter-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+}
+
+.filter:hover .filter-dropdown {
+    display: block;
+}
+
+.filter-dropdown ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    background-color: var(--soft-mist);
+}
+
+.filter-dropdown button {
+    width: 100%;
+    padding: 10px 15px;
+    border: none;
+    background: none;
+    text-align: left;
+    color: var(--deep-forest);
+    font: inherit;
+    cursor: pointer;
+}
+
+.filter-dropdown button:hover {
+    background-color: var(--pale-eualypyus);
+}
+
+.shop-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
