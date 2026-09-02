@@ -225,3 +225,15 @@ function renderCart() {
 }
 
 renderCart();
+
+const cartButton = document.getElementById("cart-button");
+const cartSidebar = document.getElementById("cart-sidebar");
+const closeCart = document.getElementById("close-cart");
+
+cartButton.addEventListener("click", () => {
+    cartSidebar.classList.add("open");
+});
+
+closeCart.addEventListener("click", () => {
+    cartSidebar.classList.remove("open");
+});
