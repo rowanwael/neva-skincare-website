@@ -5,16 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
     <header>
         <div class="navbar">
             <img src="assets/logo-h.png" class="logo" alt="Néva">
-            <nav>
+    
+            <nav id="main-nav">
                 <ul>
                     <li class="shop-dropdown">
                         <a href="shop.html">Shop <span class="arrow">⌄</span></a>
-            
+    
                         <ul class="dropdown">
                             <li><a href="shop.html?category=cleansers">Cleansers</a></li>
                             <li><a href="shop.html?category=body-care">Body Care</a></li>
@@ -24,8 +26,17 @@
                             <li><a href="shop.html?category=extras">Extras</a></li>
                         </ul>
                     </li>
+                    <li><a href="about.html">About</a></li>
                 </ul>
             </nav>
+    
+            <div class="nav-actions">
+                <button type="button" id="cart-button">
+                    Cart <span id="cart-count">0</span>
+                </button>
+                <button type="button" class="menu-toggle" id="menu-toggle"
+                        aria-label="Menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+            </div>
         </div>
         <span id="announcement">SUMMER SALE IS ON</span>
     </header>
