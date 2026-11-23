@@ -1,0 +1,220 @@
+/* ==========================================================
+   responsive.css
+   Load AFTER styles.css:
+   <link rel="stylesheet" href="css/styles.css">
+   <link rel="stylesheet" href="css/responsive.css">
+   Your existing CSS is desktop-first, so these are overrides
+   (max-width queries) rather than a rewrite.
+   ========================================================== */
+
+
+/* ---------- 1. Fluid type and spacing (all screen sizes) ---------- */
+
+h1 { font-size: clamp(2.25rem, 5vw + 1rem, 3.5rem); }
+h2 { font-size: clamp(1.75rem, 3vw + 1rem, 2.5rem); }
+h3 { font-size: clamp(1.15rem, 1.5vw + 0.8rem, 1.5rem); }
+
+section { padding: clamp(48px, 8vw, 100px) 5%; }
+
+.hero { min-height: clamp(420px, 70vh, 600px); }
+
+.product-card h3 { font-size: clamp(1.05rem, 1vw + 0.8rem, 1.5rem); }
+.product-content h1 { font-size: clamp(2rem, 4vw + 1rem, 3rem); }
+
+
+/* ---------- 2. Navbar: new pieces (all screen sizes) ---------- */
+
+.navbar nav { margin-left: auto; }
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+}
+
+#cart-button,
+.menu-toggle {
+    background: none;
+    border: none;
+    color: var(--deep-forest);
+    font-weight: bold;
+    cursor: pointer;
+    padding: 25px 20px;
+}
+
+#cart-button:hover,
+.menu-toggle:hover {
+    background-color: var(--pale-eualypyus);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+/* keyboard users and touch tablets can open the Shop dropdown too */
+.shop-dropdown:focus-within .dropdown { display: block; }
+
+.dropdown { z-index: 900; min-width: 180px; }
+
+
+/* ---------- 3. Tablet and below (900px) ---------- */
+
+@media (max-width: 900px) {
+
+    /* mobile nav */
+    .navbar { position: relative; padding: 0 5%; }
+    .navbar nav { margin-left: 0; }
+
+    #cart-button,
+    .menu-toggle { padding: 18px 14px; min-height: 44px; }
+
+    .menu-toggle { display: inline-flex; align-items: center; }
+
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--soft-mist);
+        border-top: 1px solid var(--pale-eualypyus);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+        z-index: 900;
+    }
+
+    .navbar nav.open { display: block; }
+
+    .navbar nav > ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .navbar nav li a { padding: 16px 5%; }
+
+    /* categories are always visible inside the open menu */
+    .shop-dropdown .dropdown {
+        display: block;
+        position: static;
+        background: none;
+        padding-left: 5%;
+    }
+
+    .navbar nav .dropdown li a { padding: 12px 5%; font-weight: normal; }
+
+    .arrow { display: none; }
+
+    /* grids */
+    .product-grid { grid-template-columns: repeat(2, 1fr); }
+
+    /* mission */
+    .mission {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+    .mission-divider { width: 100%; height: 1px; align-self: auto; }
+
+    /* routine */
+    .routine {
+        flex-direction: column;
+        gap: 32px;
+        padding: 48px 5%;
+    }
+    .routine-image { width: 100%; }
+    .routine-content { min-height: 0; gap: 24px; width: 100%; }
+
+    /* about */
+    .about {
+        flex-direction: column;
+        gap: 32px;
+        padding: 20px 5%;
+        margin-bottom: 60px;
+    }
+    .about-image { width: 100%; max-width: 450px; }
+    .about-divider { width: 100%; height: 1px; align-self: auto; }
+    .about-content { max-width: none; }
+
+    /* product page */
+    .product { padding: 48px 5%; }
+    .product-main { flex-direction: column; align-items: stretch; gap: 32px; }
+    .product-content { max-width: none; }
+    .product-details { margin-top: 48px; padding-top: 32px; }
+
+    /* shop header (title + filter) */
+    .shop-header { flex-wrap: wrap; gap: 12px; }
+
+    /* footer */
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 40px 5%;
+    }
+    .footer-divider { width: 100%; height: 1px; margin: 0; }
+    .footer-nav ul { flex-direction: row; gap: 24px; }
+}
+
+
+/* ---------- 4. Phone (700px and below) ---------- */
+
+@media (max-width: 700px) {
+    .category-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+
+/* ---------- 5. Small phone (600px and below) ---------- */
+
+@media (max-width: 600px) {
+
+    /* Best Sellers becomes a swipeable row */
+    .product-grid--scroll {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 16px;
+        padding-bottom: 12px;
+        -webkit-overflow-scrolling: touch;
+    }
+    .product-grid--scroll .product-card {
+        flex: 0 0 75%;
+        scroll-snap-align: start;
+    }
+
+    /* cart drawer fills the screen */
+    .cart-sidebar {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px;
+        padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    }
+
+    /* 44px tap targets */
+    .quantity button { width: 44px; height: 44px; }
+    .remove-button { padding: 14px 8px; font-size: 13px; }
+    #close-cart { width: 44px; height: 44px; }
+    .cart-item { grid-template-columns: 60px 1fr auto; gap: 12px; }
+    .cart-item img { width: 60px; height: 60px; }
+
+    .primary-button,
+    .secondary-button { min-height: 44px; }
+}
+
+
+/* ---------- 6. Very small phone (480px and below) ---------- */
+
+@media (max-width: 480px) {
+    /* every grid except the swipeable Best Sellers row */
+    .product-grid:not(.product-grid--scroll) { grid-template-columns: 1fr; }
+
+    .hero-content h1 { line-height: 1.1; }
+}
+
+
+/* ---------- 7. Taller viewport units on phones ---------- */
+
+@supports (height: 100dvh) {
+    .cart-sidebar { height: 100dvh; }
+}
+
+.filter.open .filter-dropdown { display: block; }

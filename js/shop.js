@@ -10,7 +10,7 @@ filterButtons.forEach(button => {
         productCards.forEach(card => {
 
             if (category === "all" || card.dataset.category === category) {
-                card.style.display = ""; //An empty display value basically removes the inline display: none that JavaScript may have applied.
+                card.style.display = ""; //An empty display value basically removes the inline display: none that JavaScript may have applied. 
             } else {
                 card.style.display = "none";
             }
