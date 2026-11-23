@@ -218,3 +218,59 @@ section { padding: clamp(48px, 8vw, 100px) 5%; }
 }
 
 .filter.open .filter-dropdown { display: block; }
+
+/* ---------- Checkout form (inside the cart drawer) ---------- */
+
+.checkout-form {
+    display: none;
+    flex-direction: column;
+    gap: 14px;
+    flex: 1;
+    overflow-y: auto;
+    padding-top: 20px;
+}
+
+.cart-sidebar.checkout-mode #cart-items,
+.cart-sidebar.checkout-mode .cart-summary { display: none; }
+
+.cart-sidebar.checkout-mode .checkout-form { display: flex; }
+
+.checkout-back {
+    align-self: flex-start;
+    background: none;
+    border: none;
+    color: var(--deep-forest);
+    text-decoration: underline;
+    cursor: pointer;
+    min-height: 44px;
+    padding: 8px 0;
+}
+
+.checkout-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.checkout-form input,
+.checkout-form select,
+.checkout-form textarea {
+    padding: 12px;
+    border: 1px solid var(--deep-forest);
+    border-radius: 6px;
+    background-color: #fff;
+    color: var(--deep--charcoal);
+    font-size: 16px;   /* 16px stops iPhones zooming in on focus */
+}
+
+.checkout-form textarea { min-height: 80px; resize: vertical; }
+
+.checkout-total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    padding-top: 12px;
+    border-top: 1px solid var(--deep-forest);
+}
