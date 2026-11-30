@@ -241,7 +241,7 @@ closeCart.addEventListener("click", () => {
 // ============ WHATSAPP CHECKOUT ============
 
 // Country code + number, no "+" and no spaces (Egypt example: 201012345678)
-const WHATSAPP_NUMBER = "201000000000";
+const WHATSAPP_NUMBER = "201008897205";
 
 const governorates = [
     "Cairo", "Giza", "Alexandria", "Qalyubia", "Port Said", "Suez",
@@ -391,5 +391,5 @@ checkoutForm.addEventListener("submit", (event) => {
     checkoutForm.reset();
     cartSidebar.classList.remove("checkout-mode");
 
-    cartItems.innerHTML = "<p>Thank you! Your order was sent to WhatsApp.</p>";
+    cartItems.innerHTML = "<p>Thank you! Your orders was sent to WhatsApp.</p>";
 });
